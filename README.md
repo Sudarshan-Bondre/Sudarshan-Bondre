@@ -1,4 +1,4 @@
-# Hi there, I'm Sudarshan Bondrem !... 👋
+# Hi there, I'm Sudarshan Bondre !... 👋
 
 ### 🛠️ IT Engineer | Technical Support Specialist | Network Infrastructure Expert
 
