@@ -1,28 +1,26 @@
-# Hi there, I'm Sudarshan Bondre !... 👋
+<h1 align="center">Hi there, I'm Sudarshan Bondre!..👋</h1>
 
-### 🛠️ IT Engineer | Technical Support Specialist | Network Infrastructure Expert
+<p align="center">
+  <b>IT Engineer | Passionate AWS & Cloud Architecture | Linux, Windows Server & Network Security</b><br/>
+  <i>Turning complex infrastructure into reliable solutions 💻☁️</i>
+</p>
 
-I am a dedicated IT Engineer currently working at **Maitreyee IT Service Pvt Ltd**, specializing in server management, network security, and end-user support. I have a strong track record of delivering robust networking solutions and ensuring seamless IT operations for enterprise environments.
+<p align="center">
+  <a href="mailto:sudarshanbondre15@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://www.linkedin.com/in/sudarshan-bondre-074083290"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="tel:+917756048391"><img src="https://img.shields.io/badge/Phone-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="Phone"/></a>
+</p>
 
 ---
 
-## 💼 Professional Experience
+## 🚀 About Me
 
-**Technical Support Engineer** @ *Maitreyee IT Service Pvt Ltd*  
-*April 2024 – Present*
+I am a dedicated IT Engineer and Cloud Computing postgraduate based in Pune, specializing in enterprise networking, server administration, and cloud infrastructure. With hands-on experience managing Sophos firewalls, Windows/Linux servers, and end-user support for 100+ endpoints, I bridge the gap between traditional IT operations and modern cloud architecture.
 
-**Internship Trainee** @ *Maitreyee IT Service Pvt Ltd*  
-*May 2023 – April 2024*
-
-### 🚀 Key Achievements & Projects
-
-- **Large-Scale Network Deployment:** Successfully completed **100+ end-to-end networking point installations** for a newly established company office, ensuring optimal performance and high client satisfaction.
-- **Firewall & Security Management:** Configured and implemented policies on **Sophos XGS2100 Firewall**, including setting up client VPN solutions for secure remote access.
-- **Server & Domain Administration:** Configured domain servers and user accounts with integrated **NAS connectivity** and secure VPN access for remote users.
-- **Infrastructure Setup:** Installed and configured wireless access points and wired LAN infrastructure using **D-Link, HP Aruba, and Netgear** devices.
-- **WAN Connectivity:** Managed Wide Area Network (WAN) configurations to ensure reliable and secure internet access across enterprise systems.
-- **Troubleshooting:** Diagnosed and resolved complex network issues promptly to minimize downtime and maintain optimal system performance.
-- **Vendor Coordination:** Liaised with vendors and service providers to coordinate network-related services and technical support.
+- 🔭 **Currently Working:** Technical Support Engineer @ Maitreyee IT Service Pvt Ltd
+- 🎓 **Education:** Master's in Cloud Computing (MCC) | BCS (SPPU)
+- ☁️ **Focus Area:** AWS Cloud Architecture, Network Security, System Administration
+- 📍 **Location:** Bhosari, Pune, Maharashtra
 
 ---
 
@@ -30,24 +28,55 @@ I am a dedicated IT Engineer currently working at **Maitreyee IT Service Pvt Ltd
 
 | Category | Technologies & Tools |
 | :--- | :--- |
-| **Networking** | TCP/IP, VLANs, WAN/LAN, DNS, DHCP, Routing & Switching |
-| **Security** | Sophos XGS2100 Firewall, VPN Configuration, Firewall Rules, Network Security Policies |
-| **Hardware** | D-Link, HP Aruba, Netgear (Routers, Switches, Access Points) |
-| **Server & Storage** | Windows Server, Domain Controller, User Account Management, NAS Connectivity |
-| **Support** | End-User Support, Troubleshooting, Vendor Management, IT Infrastructure Maintenance |
+| **Cloud & Virtualization** | AWS (EC2, S3, VPC, RDS, IAM), Cloud Architecture |
+| **Server Administration** | Windows Server, Linux Administration, Active Directory, NAS |
+| **Network Security** | Sophos XGS2100 Firewall, VPN, VLAN, TCP/IP, DNS/DHCP |
+| **Hardware & Networking** | HP Aruba, D-Link, Netgear, LAN/WAN, Wireless APs |
+| **IT Support** | Troubleshooting, End-User Support, Vendor Management |
 
 ---
 
-## 🌐 Connect With Me
+## 💼 Professional Experience
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/sudarshan-bondre-074083290" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:Sudarshanbondre15@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
-</p>
+### Technical Support Engineer | Maitreyee IT Service Pvt Ltd
+*April 2024 – Present*
+
+- ✅ Delivered **100+ end-to-end networking point installations** for enterprise offices
+- 🔒 Configured **Sophos XGS2100 Firewall** policies, client VPN, and security rules
+- 🖥️ Managed domain servers, user accounts, NAS connectivity, and remote access
+- 🌐 Deployed HP Aruba, D-Link, and Netgear routers/switches for secure LAN/WAN
+- 🔧 Diagnosed and resolved network issues ensuring minimal downtime
+
+### Internship Trainee | Maitreyee IT Service Pvt Ltd
+*May 2023 – April 2024*
+
+- Assisted in enterprise networking, server administration, and WAN connectivity
+- Installed wireless access points and wired LAN infrastructure
+- Provided technical support and fault diagnosis for end-users
+
+---
+
+## 🎓 Education & Certifications
+
+| Credential | Institution / Provider | Year |
+| :--- | :--- | :--- |
+| **Master's in Cloud Computing (MCC)** | Jetking Institute, Pune | Completed |
+| **Bachelor of Computer Science (BCS)** | Savitribai Phule Pune University | 2023 – 2026 |
+| **AWS Technical Essentials** | AWS Training & Certification | June 2026 |
+| **AWS Microcredential Preview** | AWS Training & Certification | June 2026 |
+| **Technical Support Fundamentals** | Google (Coursera) | Jan 2024 |
+
+---
+
+## 📂 Featured Projects
+
+> 💡 *Building practical cloud and automation projects to complement enterprise experience*
+
+| Project | Description | Tech Stack |
+| :--- | :--- | :--- |
+| **Network Automation Scripts** | Python/Bash scripts for ping monitoring & config backups | Python, Bash |
+| **Sophos Firewall Guide** | Documentation for VPN setup & security policy implementation | Sophos XGS, Markdown |
+| **AWS Cloud Lab** | Hands-on VPC, EC2, S3, and IAM architecture deployment | AWS Console |
 
 ---
 
@@ -59,12 +88,7 @@ I am a dedicated IT Engineer currently working at **Maitreyee IT Service Pvt Ltd
 
 ---
 
-> *"Passionate about building secure, efficient, and reliable IT infrastructure that empowers businesses and enhances user productivity."*
-
-📍 **Location:** Pune, India  
-🗣️ **Languages:** English, Hindi, Marathi  
-🏍️ **Hobbies:** Solo Bike Riding, Self-Reflection
-
----
-
-### ⭐️ Thanks for visiting my profile! Feel free to reach out if you'd like to collaborate on IT infrastructure projects or discuss network security best practices.
+<p align="center">
+  <i>🏍️ Solo Bike Rider | 📚 Continuous Learner | 🇮🇳 Pune, India</i><br/><br/>
+  <b>Thanks for visiting my profile!</b> Feel free to reach out for cloud infrastructure projects, networking collaborations, or IT support discussions.
+</p>
